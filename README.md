@@ -114,6 +114,6 @@ Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch t�
 
 <!-- Viết ở Trạm 5, sau khi đã tô màu dashboard. Mỗi dòng một câu, có số. -->
 
-- Đèn bật trước: <!-- Điền: id và tên chỉ số, đang bao nhiêu, màu gì (XANH / VÀNG / ĐỎ / XÁM) -->
-- Luật chạy đầu tiên: <!-- Điền: "Luật N", vì số nào trong Khối 2 vượt ngưỡng nào -->
-- Tôi sẽ KHÔNG: <!-- Điền: việc bạn sẽ không làm dù đèn đỏ (vế KHÔNG THÌ của luật đó) -->
+- Đèn bật trước: L1 · Đường giữ chân ngừng rơi sau D30 đang XÁM vì chưa đợt nào đủ tuần 9, nhưng Đợt 3 (sau chiến dịch quảng cáo lớn) vẫn rơi từ 20% ở W4 xuống 13% ở W6, tức rơi 35% chỉ trong 2 tuần.
+- Luật chạy đầu tiên: Luật 2 ⏹, vì chi phí AI nhóm dùng nặng là 85.000đ ÷ 99.000đ ≈ 0,86, vượt ngưỡng đỏ 0,65, và nhóm top 10% của 610 người trả tiền có 61 người, đủ mẫu ≥ 30.
+- Tôi sẽ KHÔNG: tăng giá gói 99.000đ cho toàn bộ người dùng hay lặng lẽ đổi sang mô hình rẻ hơn cho mọi người, vì 90% người dùng còn lại đang có lãi và sẽ bị phạt thay cho nhóm dùng nặng.
